@@ -1,5 +1,6 @@
 # VULNERABILITIES, THREATS AND ATTACKS
 
+
 • Categories of vulnerabilities
 
 Corrupted (loss of integrity)
