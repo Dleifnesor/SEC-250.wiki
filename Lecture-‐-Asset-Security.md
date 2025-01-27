@@ -1,4 +1,8 @@
-### Asset Identification - The process of identifying and cataloging important IT and software assets within an organization
+### Asset Identification
+
+The process of identifying and cataloging important IT and software assets within an organization
+
+***
 
 Components:
 
@@ -11,6 +15,10 @@ Asset management: Tools and techniques for tracking and securing assets.
 These include IoT devices, and peripherals
 
 ## Threat Analysis
+
+The process of identifying potential security threats to assets
+
+***
 
 Components: 
 
