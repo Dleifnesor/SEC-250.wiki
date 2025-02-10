@@ -31,7 +31,7 @@ Digital Signature Standard (DSS): Incorporates the Digital Signature Algorithm (
 
 ***
 
-Hash Functions
+### Hash Functions
 
 Cryptography is used for a variety of purposes in cybersecurity, such as
 
