@@ -19,7 +19,7 @@ Data Encryption Standard (DES) and Triple DES: Although DES is largely obsolete 
 
 ***
 
-Asymmetric encryption types:
+### Asymmetric encryption types:
 
 Rivest Shamir Adleman (RSA): Uses large prime numbers to create keys. RSA is often used for digital signatures and secure communication.
  
@@ -28,6 +28,8 @@ Elliptic Curve Cryptography (ECC): Uses a curve diagram to represent points that
 Diffie-Hellman: A key exchange technique that allows two users to securely exchange public and private keys over an insecure network. 
 
 Digital Signature Standard (DSS): Incorporates the Digital Signature Algorithm (DSA). 
+
+***
 
 Hash Functions
 
