@@ -35,6 +35,20 @@ Digital Signature Standard (DSS): Incorporates the Digital Signature Algorithm (
 
 Hashing is a process by which a unique fixed-size identifier, often called a hash, is generated from data of arbitrary size. Hash functions are mathematical algorithms that produce a hash code or digest by processing the data. The primary attribute of a hash function is that it is a one-way function—data processed through a hash function is practically impossible to reverse-engineer.
 
+### Properties of Hash Functions
+
+Hash functions exhibit several crucial properties that ensure they are effective and secure for use in cryptography:
+
+• Deterministic: The same input always produces the same output.
+
+• Quick Computation: Hashes are computed quickly, making processes efficient even with large data volumes.
+
+• Pre-image Resistance: It should be computationally infeasible to reverse the hash, meaning you cannot determine the original input from the hash output.
+
+• Small Changes in Input Produce Big Changes in Output: Even a minor change in input (like changing one letter) should result in a completely different hash.
+
+• Collision Resistance: It should be highly unlikely that two different inputs will produce the same hash output.
+
 
 ***
 
