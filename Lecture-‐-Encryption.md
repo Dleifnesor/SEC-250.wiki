@@ -96,6 +96,13 @@ Hash functions exhibit several crucial properties that ensure they are effective
 
 ***
 
+![image](https://github.com/user-attachments/assets/54df9585-bf1e-4cd6-ac45-e85cd2451a86)
+
+
+***
+
+## Uses
+
 Cryptography is used for a variety of purposes in cybersecurity, such as
 
 Data encryption: protecting data on databases (you wouldn't want SSN's stored in cleartext)
