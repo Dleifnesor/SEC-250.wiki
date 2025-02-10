@@ -1,8 +1,26 @@
 # Types of encryption
 
-Symmetric encryption
+### Symmetric encryption
 
 ![image](https://github.com/user-attachments/assets/efe64b99-442a-4055-92c5-e386ca889c3e)
+
+Symmetric Encryption involves a type of encryption where the same key is used for both encrypting and decrypting information. This method relies on shared secret keys, making it essential that all parties securely exchange and store these keys.
+
+Speed: Typically faster than asymmetric encryption due to simpler key management and less computational overhead.
+
+Usage: Ideal for scenarios where large amounts of data need to be encrypted, such as file and database encryption.
+
+Security Risk: The key must remain secret; if compromised, the security of all encrypted data is at risk.
+
+### Symmetric Encryption Algorithms
+
+Symmetric encryption utilizes various algorithms, each with unique features and security levels. Common examples include:
+AES (Advanced Encryption Standard): Widely used and considered very secure, with key sizes of 128, 192, and 256 bits.
+
+DES (Data Encryption Standard): An older standard that was commonly used but is now considered less secure due to its shorter key length (56 bits).
+
+3DES (Triple Data Encryption Standard): An evolution of DES that applies the DES cipher algorithm three times to each data block, increasing security.
+
 
 ### Types of symmetric encryption
 
