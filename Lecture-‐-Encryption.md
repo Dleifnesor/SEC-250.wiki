@@ -4,7 +4,7 @@ Symmetric encryption
 
 ![image](https://github.com/user-attachments/assets/efe64b99-442a-4055-92c5-e386ca889c3e)
 
-*** Types of symmetric encryption
+### Types of symmetric encryption
 
 AES, blowfish, DES
 
