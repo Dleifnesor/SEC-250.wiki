@@ -19,6 +19,30 @@ Data Encryption Standard (DES) and Triple DES: Although DES is largely obsolete 
 
 ***
 
+Asymmetric encryption:
+
+Asymmetric encryption, also known as public key cryptography, uses two different but mathematically related keys: one key is used for encryption (public key) and the other for decryption (private key). The public key can be shared with anyone, while the private key must be kept secret. This method allows secure data transmission even over insecure channels and facilitates digital signatures and encryption.
+
+Key Characteristics:
+
+Non-repudiation: It ensures that a party cannot deny the authenticity of their signature on a document or a message.
+
+Authentication: The public key framework supports strong authentication services.
+
+Confidentiality and Integrity: Ensures that messages are confidential and have not been altered in transit. 
+
+### Key Pairs (Public and Private Keys)
+
+Functionality: The public key is used to encrypt messages or verify signatures, and the private key is used to decrypt messages or create signatures.
+
+Security: The strength lies in the difficulty of deriving the private key from the public key, typically involving complex mathematical computations.
+Common Algorithms
+
+RSA (Rivest-Shamir-Adleman): One of the earliest public-key systems and widely used for secure data transmission. It's based on the practical difficulty of factoring the product of two large prime numbers.
+
+ECC (Elliptic Curve Cryptography): Offers stronger security with smaller key sizes, making it efficient for use in mobile environments where computing power and storage are limited.
+
+
 ### Asymmetric encryption types:
 
 Rivest Shamir Adleman (RSA): Uses large prime numbers to create keys. RSA is often used for digital signatures and secure communication.
