@@ -9,6 +9,7 @@ Symmetric encryption
 AES, blowfish, DES
 
 MODERN SYMMETRIC SYSTEMS
+
 Advanced Encryption Standard (AES): Now the gold standard in symmetric encryption, used globally to protect sensitive data in transit and at rest. AES is robust against various attacks and is approved by the U.S. government for securing classified information.
 
 Data Encryption Standard (DES) and Triple DES: Although DES is largely obsolete due to its vulnerability to brute-force attacks,
