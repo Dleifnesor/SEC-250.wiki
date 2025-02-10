@@ -33,6 +33,11 @@ Digital Signature Standard (DSS): Incorporates the Digital Signature Algorithm (
 
 ### Hash Functions
 
+Hashing is a process by which a unique fixed-size identifier, often called a hash, is generated from data of arbitrary size. Hash functions are mathematical algorithms that produce a hash code or digest by processing the data. The primary attribute of a hash function is that it is a one-way function—data processed through a hash function is practically impossible to reverse-engineer.
+
+
+***
+
 Cryptography is used for a variety of purposes in cybersecurity, such as
 
 Data encryption: protecting data on databases (you wouldn't want SSN's stored in cleartext)
