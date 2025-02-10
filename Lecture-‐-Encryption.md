@@ -19,7 +19,7 @@ Data Encryption Standard (DES) and Triple DES: Although DES is largely obsolete 
 
 ***
 
-Asymmetric encryption:
+### Asymmetric encryption:
 
 Asymmetric encryption, also known as public key cryptography, uses two different but mathematically related keys: one key is used for encryption (public key) and the other for decryption (private key). The public key can be shared with anyone, while the private key must be kept secret. This method allows secure data transmission even over insecure channels and facilitates digital signatures and encryption.
 
