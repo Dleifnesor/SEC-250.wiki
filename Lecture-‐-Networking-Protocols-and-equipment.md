@@ -98,6 +98,9 @@ Attackers generate massive amounts of network traffic to make resources inaccess
 
 ## Preventative Measures
 
+![image](https://github.com/user-attachments/assets/c0888689-95d0-4ee2-9d33-6ea2793b1773)
+
+
 ### Hardening Network Security
 - Apply appropriate configurations and firmware updates
 - Change default passwords and use strong ones
