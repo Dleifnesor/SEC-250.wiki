@@ -112,6 +112,7 @@ Attackers generate massive amounts of network traffic to make resources inaccess
   - VLANs
   - VPNs
   - Session Management & Timeouts
+![image](https://github.com/user-attachments/assets/86b0034e-0a82-4728-ac5b-dca6889bca40)
 
 ### Security Awareness & Policies
 - Create clear security policies
