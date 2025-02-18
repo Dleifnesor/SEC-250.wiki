@@ -230,20 +230,12 @@ up to the application layer. The application layer will then feed the
 human-readable data along to Ms. Palmer’s email software, which will allow her
 to read Mr. Cooper’s email on her laptop screen.
 
-<div align="center">
-<img src="media/Wireshark_3.0.3_screenshot.png">
-<p><strong>Figure:</strong> Wireshark example of headers.</p>
-</div>
+![image](https://github.com/user-attachments/assets/9d9789d7-02d7-4e7a-8397-a0ff42781cd5)
 
 ## OSI model layers
 
 ### Brief looks of layers
-
-<div align="center">
-<img src="media/osi-model-7-layers.svg">
-<p><strong>Figure:</strong> the OSI layers and their usage.</p>
-</div>
-
+![image](https://github.com/user-attachments/assets/2770dcc7-3c2f-498e-906f-52ac4629c875)
 ### Detailed table
 
 | Layer | OSI model layer | Protocol Data Unit | Devices                                    | Protocols                                                    |
