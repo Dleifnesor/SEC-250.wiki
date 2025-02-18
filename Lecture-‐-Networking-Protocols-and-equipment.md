@@ -254,10 +254,7 @@ to read Mr. Cooper’s email on her laptop screen.
 
 #### L7 the application layer
 
-<div align="center">
-<img src="media/7-application-layer.svg">
-<p><strong>Figure:</strong> L7 the application layer</p>
-</div>
+![image](https://github.com/user-attachments/assets/321e80df-9f83-4955-acb4-3cadb71507ed)
 
 This is the only layer that directly interacts with data from the user.
 Software applications like web browsers and email clients rely on the
@@ -272,10 +269,7 @@ the protocols that enables email communications), etc.
 
 #### L6 the presentation layer
 
-<div align="center">
-<img src="media/6-presentation-layer.svg">
-<p><strong>Figure:</strong> L6 the presentation layer.</p>
-</div>
+![image](https://github.com/user-attachments/assets/6566b2dc-9ed0-4dbd-a6d9-aeb618930a27)
 
 This layer is primarily responsible for preparing data so that it can be used
 by the application layer; in other words, layer 6 makes the data presentable
@@ -303,10 +297,7 @@ two types: lossy (data integrity isn't guaranteed) or lossless
 
 #### L5 the session layer
 
-<div align="center">
-<img src="media/5-session-layer.svg">
-<p><strong>Figure:</strong> L5 the session layer.</p>
-</div>
+![image](https://github.com/user-attachments/assets/7aa7a9ba-30f5-4b45-952a-b12706523718)
 
 This is the layer responsible for opening and closing communication between
 the two devices. The time between when the communication is opened and closed
@@ -327,10 +318,7 @@ files as data packets, session management.
 
 #### L4 the transport layer
 
-<div align="center">
-<img src="media/4-transport-layer.svg">
-<p><strong>Figure:</strong> L4 the transport layer.</p>
-</div>
+![image](https://github.com/user-attachments/assets/e239e695-eb20-43e6-a97d-66b68ee0e158)
 
 This layer is separated by two protocols like Transport Control Protocol and
 User Datagram Protocol. TCP is following connection-oriented transmission.
@@ -354,10 +342,7 @@ units and make use of automatic repeat request if it isn’t.
 
 #### L3 the network layer
 
-<div align="center">
-<img src="media/3-network-layer.svg">
-<p><strong>Figure:</strong> L3 the network layer.</p>
-</div>
+![image](https://github.com/user-attachments/assets/3c24d94b-6226-45be-b689-386f645ece33)
 
 The network layer is responsible for facilitating data transfer between two
 different networks. If the two devices communicating are on the same network,
@@ -374,10 +359,7 @@ system-intermediate system).
 
 #### L2 the data link layer
 
-<div align="center">
-<img src="media/2-data-link-layer.svg">
-<p><strong>Figure:</strong> L2 the data link layer.</p>
-</div>
+![image](https://github.com/user-attachments/assets/c8a5e015-e1c6-4357-9b65-0f601eabbcd6)
 
 The data link layer is very similar to the network layer, except the data link
 layer facilitates data transfer between two devices on the SAME network.
@@ -394,10 +376,7 @@ access media, controls how data is placed and received from the media
 
 #### L1 the physical layer
 
-<div align="center">
-<img src="media/1-physical-layer.svg">
-<p><strong>Figure:</strong> L1 the physical layer.</p>
-</div>
+![image](https://github.com/user-attachments/assets/b5a7de22-39fb-4faa-91ef-20e5c96d79d5)
 
 This layer includes the physical equipment involved in the data transfer,
 such as the cables and switches. This is also the layer where the data gets
