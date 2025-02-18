@@ -145,9 +145,6 @@ Table of contents:
     - [L1 the physical layer](#l1-the-physical-layer)
   - [Transport layer ports](#transport-layer-ports)
   - [Important ports on transport layer](#important-ports-on-transport-layer)
-  - [Acronyms](#acronyms)
-- [TCP/IP model vs OSI model](#tcp/ip-vs-osi-model)
-- [Credits](#credits)
 
 ## What is the OSI model?
 
