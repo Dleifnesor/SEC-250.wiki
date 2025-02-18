@@ -235,7 +235,7 @@ to read Mr. Cooper’s email on her laptop screen.
 ## OSI model layers
 
 ### Brief looks of layers
-![image](https://github.com/user-attachments/assets/2770dcc7-3c2f-498e-906f-52ac4629c875)
+[image](https://github.com/sprytnyk/the-osi-model/blob/master/media/osi-model-7-layers.svg)
 ### Detailed table
 
 | Layer | OSI model layer | Protocol Data Unit | Devices                                    | Protocols                                                    |
