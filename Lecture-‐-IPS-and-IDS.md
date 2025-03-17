@@ -29,3 +29,14 @@ False positives: IDS may generate false positives, which can lead to unnecessary
 Limited visibility: IDS may not have comprehensive visibility into the network, making it difficult to detect unknown threats.
 Detection time: IDS detection time can be slower compared to other security measures, such as IPS.
 Maintenance: IDS requires regular maintenance and updating to ensure accurate detection of new threats.
+
+# How do we protect a network?
+
+historically this was done with a closed network, meaning that access was restricted to whitelisted users
+
+A more modern approach to securing these services is a VPN (Virtual Private Network)
+
+A VPN is essentially a proxy with added encryption, where traffic is sent, and redirected to the intended service through the VPN server
+
+![image](https://github.com/user-attachments/assets/2c97859b-f989-4593-bcf8-5e868530aca0)
+
