@@ -80,7 +80,8 @@ Ensure IPv6 is disabled on both VMs before proceeding.
 1. Navigate to: `Control Panel > Programs > Programs and Features > Turn Windows features on or off`.
 2. Check **Internet Information Services (IIS)**.
 3. Open IIS Manager (`inetmgr`) and verify the installation.
-![image](https://github.com/user-attachments/assets/5c70d8d6-9496-4b9e-9c58-f206265c8e8b)
+![image](https://github.com/user-attachments/assets/2352d9e8-b633-4da8-a745-26ff1d5e6de1)
+
 
 ### **Task 10: Configure IIS and Access Website from VM02**
 1. In IIS Manager:
@@ -90,4 +91,5 @@ Ensure IPv6 is disabled on both VMs before proceeding.
    - Start the website
 2. From VM02, access the website using **VM01's VPN IP address**.
 
+![image](https://github.com/user-attachments/assets/5c70d8d6-9496-4b9e-9c58-f206265c8e8b)
 ---
