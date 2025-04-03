@@ -1,0 +1,20 @@
+# How to clone a VM
+
+***
+
+1. right click VM in workstation, Manage > clone 
+
+![image](https://github.com/user-attachments/assets/3c95c17e-d634-4bca-b274-0380cd58df90)
+
+![image](https://github.com/user-attachments/assets/f24f0e41-5afb-4be5-bdc5-384f2b736d7f)
+choose full clone to get a separate VM
+![image](https://github.com/user-attachments/assets/ba015a28-55ea-43bd-835d-634c9d4ab510)
+
+Done :)
+![image](https://github.com/user-attachments/assets/19b31fd4-4ce6-48ef-bc70-d282f23d3075)
+
+***
+# Snapshots
+2. go to VM > Snapshot > take snapshot
+![image](https://github.com/user-attachments/assets/c705fcdf-5180-4561-822b-2dfb7345b133)
+
