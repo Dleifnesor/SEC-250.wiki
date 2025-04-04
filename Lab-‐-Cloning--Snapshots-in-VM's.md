@@ -12,9 +12,16 @@ choose full clone to get a separate VM
 
 Done :)
 ![image](https://github.com/user-attachments/assets/19b31fd4-4ce6-48ef-bc70-d282f23d3075)
+ 
+
+Proof of separate VMs
+![image](https://github.com/user-attachments/assets/7c793afe-0b79-4754-b67f-aecf824eba3e)
+![image](https://github.com/user-attachments/assets/6704d543-57f3-4ab2-92db-67627d3abe1e)
 
 ***
 # Snapshots
 2. go to VM > Snapshot > take snapshot
 ![image](https://github.com/user-attachments/assets/c705fcdf-5180-4561-822b-2dfb7345b133)
+
+
 
