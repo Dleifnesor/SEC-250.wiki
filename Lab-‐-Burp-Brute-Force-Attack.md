@@ -8,8 +8,6 @@ Learn to identify web application vulnerabilities using Burp Suite and Damn Vuln
 ## Requirements
 - Windows VM with DVWA installed
 - Kali Linux VM with Burp Suite installed
-- [Instructional Video Link](#) *(insert actual link)*
-
 ---
 
 ## Part 1: Installing and Setting Up DVWA on Windows VM
