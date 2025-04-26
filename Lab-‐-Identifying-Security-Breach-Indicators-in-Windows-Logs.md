@@ -1,8 +1,4 @@
 # Security Log Analysis Lab
-
-## Objective
-Learn to identify log entries in Windows Event Viewer that may indicate a security breach and create alerts for critical security events.
-
 ---
 
 ## Part 1: Security Log Analysis
@@ -21,14 +17,19 @@ Learn to identify log entries in Windows Event Viewer that may indicate a securi
 
 ### Step 3: Locate Events
 Use the **Filter Current Log** feature:
+![image](https://github.com/user-attachments/assets/c977790d-38e7-4526-acf2-14d34b3f66ea)
+
 - Right-click on the Security log > **Filter Current Log**.
 - In the filter box, input the following Event IDs: `4625, 4648, 4720, 1102`
 
-### Step 4: Record Events
-For each found event:
-- Note the **Event ID**, **Date/Time**, **User Account**, and **Computer Name**.
-- Take a **screenshot** showing the log details.
-- **Upload screenshots on Canvas**.
+![image](https://github.com/user-attachments/assets/a42d8216-54b5-47c9-91ea-622f61d6bb48)
+
+login failed:
+![image](https://github.com/user-attachments/assets/1cb15e59-69e5-4a68-baf2-3525e4c13d92)
+
+Logon with Explicit Credentials:
+![image](https://github.com/user-attachments/assets/0fee61b4-334d-49c6-a4ad-ea323ef913f1)
+
 
 ### Step 5: Critical Log Analysis
 Look for:
@@ -36,7 +37,11 @@ Look for:
 - Logins from multiple locations in short time frames.
 - Rapid sequences of failed login attempts.
 
-Document findings and take **screenshots**.
+Late login time:
+![image](https://github.com/user-attachments/assets/cb7a6678-0e1d-47f7-9dbc-e966b0deea21)
+
+
+
 
 ---
 
@@ -50,17 +55,25 @@ Document findings and take **screenshots**.
    - By log: `Security`
    - By Event ID: `4625, 4648, 4720, 1102`
 3. Name your view (e.g., `Critical Security Events`).
-4. Take a **screenshot** of the Custom View settings and save it.
+
+![image](https://github.com/user-attachments/assets/fa381af7-b3c1-4aeb-8c98-d063a3743835)
 
 ### Step 2: Setup Alerts
 **Optional advanced task** – Attach a task to send an email:
 
 1. Right-click a log entry > **Attach Task to This Event**.
+![image](https://github.com/user-attachments/assets/1c1ce984-416b-4bd6-8c0e-cb66ad4cc743)
+
+![image](https://github.com/user-attachments/assets/0374a69d-a7e0-44c7-a9e2-1ca7ef3fbbc9)
+
+![image](https://github.com/user-attachments/assets/171eed33-fc0e-45e1-8988-b2760fb88d7d)
+
 2. Use Task Scheduler to:
    - Name your task.
    - Trigger: When the event occurs.
    - Action: Send an email (may require a script as the built-in email function is deprecated).
-3. Document the process with **screenshots**.
+![image](https://github.com/user-attachments/assets/83dc9531-dd76-4226-b8ea-00a9efdf17b9)
 
+set email alert for event tag 4625 and 1102
 ---
 
