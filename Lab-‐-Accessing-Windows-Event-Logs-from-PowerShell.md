@@ -31,7 +31,8 @@ Get-EventLog system -source Microsoft-Windows-Winlogon
 - **InstanceID 7001** = User Logon
 - **InstanceID 7002** = User Logoff
 
-> 📸 **Deliverable-1**: Screenshot of Winlogon logs output
+![image](https://github.com/user-attachments/assets/e9f06193-5e78-472f-8822-1ef2e979f7bd)
+
 
 ---
 
@@ -50,7 +51,8 @@ Get-EventLog system -source Microsoft-Windows-Winlogon -after (get-date).AddDays
 ```powershell
 Get-EventLog system -source Microsoft-Windows-Winlogon -after (get-date).AddMinutes(-20)
 ```
-> 📸 **Deliverable-2**: Screenshot of modified script and result
+![image](https://github.com/user-attachments/assets/aceadf5c-111d-437c-8c54-d646a22c88b8)
+
 
 ---
 
@@ -58,7 +60,8 @@ Get-EventLog system -source Microsoft-Windows-Winlogon -after (get-date).AddMinu
 ```powershell
 Get-EventLog security -after (get-date).AddDays(-1) | where { $_.InstanceID -eq 4625 }
 ```
-> 📸 **Deliverable-3**: Screenshot of failed logon attempts output
+![image](https://github.com/user-attachments/assets/00f22d27-5b6f-41f5-bfab-7752a1e884ca)
+
 
 ---
 
@@ -68,8 +71,7 @@ Get-EventLog security -after (get-date).AddDays(-1) | where { $_.InstanceID -eq 
 ```powershell
 Get-EventLog system -after (get-date).AddDays(-1) | where { $_.EventID -eq 6006 }
 ```
-> 📸 **Deliverable-4**: Screenshot of shutdown log command and results
-
+![image](https://github.com/user-attachments/assets/d2e7ddc4-f747-4fa1-ae06-32dfc88d7905)
 ---
 
 ## Bonus: Service Management
@@ -78,28 +80,29 @@ Get-EventLog system -after (get-date).AddDays(-1) | where { $_.EventID -eq 6006 
 ```powershell
 Get-Service
 ```
-> 📸 **Deliverable**: Screenshot + command output
+![image](https://github.com/user-attachments/assets/5388d138-b3a1-4d27-9e6f-40f8ee7a1eca)
+
 
 ### List Services Running Under Specific Account
 ```powershell
 Get-WmiObject win32_service | where { $_.StartName -eq "NT AUTHORITY\NetworkService" }
 ```
-> 📸 **Deliverable**: Screenshot + command output
+![image](https://github.com/user-attachments/assets/83d87bae-9406-44da-a10b-62e3b0cdbcea)
 
 ### Restart a Service (Example: Windows Audio)
 ```powershell
 Restart-Service -Name Audiosrv
 ```
-> 📸 **Deliverable**: Screenshot + command output
-
+![image](https://github.com/user-attachments/assets/cd007a63-b775-4d0e-bfcd-690b419d307b)
 ### Check Status of Specific Service (Windows Update)
 ```powershell
 Get-Service -Name wuauserv
 ```
-> 📸 **Deliverable**: Screenshot + command output
+![image](https://github.com/user-attachments/assets/4caad0ec-a557-4fc4-814f-5dacc06eb984)
 
 ### Change Startup Type to Manual
 ```powershell
 Set-Service -Name wuauserv -StartupType Manual
 ```
-> 📸 **Deliverable**: Screenshot + command output
+![image](https://github.com/user-attachments/assets/55a71037-cfcc-4b44-af59-8de07e876a62)
+
